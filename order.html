@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison Sarah - Order</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-bar">
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+        </nav>
+      </div>
+    </header>
+    <div class="container">
+      <main>
+        <section>
+          <h1 class="brand">Order Online</h1>
+          <p>
+            Pre-order form coming soon! In the meantime, please call us at
+            <strong>+49 157 1234567</strong> to place your order.
+          </p>
+
+          <!-- pre-order form: three fieldsets with legends (who is picking up, pickup day, your order). Name and email as required .field inputs with placeholders; the pickup day as a radio group with Saturday preselected and a select of pickup times; the order as product checkboxes, a textarea for notes, and a submit button. Every input labeled with for, every input named. -->
+          <form>
+            <fieldset>
+              <legend>Who is picking up?</legend>
+              <label for="name">Name:</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your Name"
+                required
+              />
+              <label for="email">Email:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+            </fieldset>
+
+            <fieldset>
+              <legend>Pickup Day</legend>
+              <label for="monday">
+                <input
+                  type="radio"
+                  id="monday"
+                  name="pickup-day"
+                  value="Monday"
+                />
+                Monday
+              </label>
+              <label for="tuesday">
+                <input
+                  type="radio"
+                  id="tuesday"
+                  name="pickup-day"
+                  value="Tuesday"
+                />
+                Tuesday
+              </label>
+              <label for="wednesday">
+                <input
+                  type="radio"
+                  id="wednesday"
+                  name="pickup-day"
+                  value="Wednesday"
+                />
+                Wednesday
+              </label>
+              <label for="thursday">
+                <input
+                  type="radio"
+                  id="thursday"
+                  name="pickup-day"
+                  value="Thursday"
+                />
+                Thursday
+              </label>
+              <label for="friday">
+                <input
+                  type="radio"
+                  id="friday"
+                  name="pickup-day"
+                  value="Friday"
+                />
+                Friday
+              </label>
+              <label for="saturday">
+                <input
+                  type="radio"
+                  id="saturday"
+                  name="pickup-day"
+                  value="Saturday"
+                  checked
+                />
+                Saturday
+              </label>
+
+              <label for="pickup-time">Pickup Time:</label>
+              <select id="pickup-time" name="pickup-time">
+                <option value="10am">10:00 AM</option>
+                <option value="11am">11:00 AM</option>
+                <option value="12pm">12:00 PM</option>
+                <option value="1pm">1:00 PM</option>
+                <option value="2pm">2:00 PM</option>
+                <option value="3pm">3:00 PM</option>
+                <option value="4pm">4:00 PM</option>
+                <option value="5pm">5:00 PM</option>
+                <option value="6pm">6:00 PM</option>
+              </select>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your Order</legend>
+              <label for="bread">
+                <input
+                  type="checkbox"
+                  id="bread"
+                  name="order-item[]"
+                  value="Whole Wheat Bread"
+                />
+                Whole Wheat Bread
+              </label>
+              <label for="baguette">
+                <input
+                  type="checkbox"
+                  id="baguette"
+                  name="order-item[]"
+                  value="Baguette"
+                />
+                Baguette
+              </label>
+              <label for="croissant">
+                <input
+                  type="checkbox"
+                  id="croissant"
+                  name="order-item[]"
+                  value="Croissant"
+                />
+                Croissant
+              </label>
+              <label for="Pain au Chocolat">
+                <input
+                  type="checkbox"
+                  id="pain-au-chocolat"
+                  name="order-item[]"
+                  value="Pain au Chocolat"
+                />
+                Pain au Chocolat
+              </label>
+
+              <label for="cakes">
+                <input
+                  type="checkbox"
+                  id="cakes"
+                  name="order-item[]"
+                  value="Cakes"
+                />
+                Custom Cakes
+              </label>
+              <label for="notes">Additional Notes:</label>
+              <textarea
+                id="notes"
+                name="notes"
+                placeholder="Any special requests?"
+              ></textarea>
+              <button type="submit">Submit Order</button>
+            </fieldset>
+          </form>
+        </section>
+      </main>
+    </div>
+    <footer>Copyright 2026 Maison Sarah. All rights reserved.</footer>
+  </body>
+</html>
