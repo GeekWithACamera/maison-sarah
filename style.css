@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 html {
   font-size: 62.5%;
 }
@@ -7,6 +11,7 @@ body {
   line-height: 1.6;
   background-color: #faf5ee;
   color: #2f2a25;
+  margin: 0;
 }
 
 h1 {
@@ -39,11 +44,44 @@ footer {
   color: #faf5ee;
   text-align: center;
   font-size: 1.4rem;
+  padding: 1.2rem 2rem;
+}
+
+.container {
+  max-width: 96rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-image {
+  max-width: 100%;
+}
+
+nav {
+  display: flex;
+  gap: 2.4rem;
 }
 /* nav links styled through the descendant selector nav a with text-decoration: none and contrast ratio of at least 4.5:1 */
 nav a {
   text-decoration: none;
   color: #faf5ee;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e3d9c9;
+  padding: 1.6rem;
+  max-width: 28rem;
+}
+
+.card img {
+  width: 100%;
 }
 
 /* a grouped color for price elements with a contrast ratio of at least 4.5:1 on a background color of #faf5ee */

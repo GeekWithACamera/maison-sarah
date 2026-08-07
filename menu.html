@@ -8,47 +8,66 @@
   </head>
   <body>
     <header>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="menu.html">Menu</a>
-        <a href="order.html">Order</a>
-      </nav>
+      <div class="header-bar">
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+        </nav>
+      </div>
     </header>
-    <main>
-      <section>
-        <h1 class="brand">Our Menu</h1>
-        <p class="tagline"> Handmade bread and pastries, baked every morning by Sarah and her team.</p>
-        <p>
-      
-          <!-- menu as nested lists, at least three categories with at least two items each. Wrap each price you mention in a span -->
-          <ul>
-            <li>
-              <strong>Artisan Breads</strong>
-              <ul>
-                <li>Whole Wheat Bread - <span class="price">€3.50</span></li>
-                <li>Baguette - <span class="price">€2.50</span></li>
-              </ul>
-            </li>
-            <li>
-              <strong>French Pastries</strong>
-              <ul>
-                <li>Croissant - <span class="price">€2.00</span></li>
-                <li>Pain au Chocolat - <span class="price">€2.50</span></li>
-              </ul>
-            </li>
-            <li>
-              <strong>Custom Cakes</strong>
-              <ul>
-                <li>Chocolate Cake - <span class="price">€8.00</span></li>
-                <li>Carrot Cake - <span class="price">€9.00</span></li>
-              </ul>
-            </li>
-          </ul>
-        </p>
-        <img src="images\186115300_xs.jpg" alt="Freshly baked bread" />
-      </section>
+    <div class="container">
+      <main>
+        <section class="card-row">
+          <h1 class="brand">Our Menu</h1>
+          <p class="tagline">
+            Handmade bread and pastries, baked every morning by Sarah and her
+            team.
+          </p>
 
-    </main>
+          <h2>Weekend Special</h2>
+
+          <article class="card">
+            <h3>Artisan Breads</h3>
+            <img
+              class="product-photo"
+              src="images\Artisan-Bread.jpg"
+              alt="Artisan bread"
+            />
+            <ul>
+              <li>Whole Wheat Bread - <span class="price">€3.50</span></li>
+              <li>Baguette - <span class="price">€2.50</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>French Pastries</h3>
+            <img
+              class="product-photo"
+              src="images\186115300_xs.jpg"
+              alt="French pastries"
+            />
+
+            <ul>
+              <li>Croissant - <span class="price">€2.00</span></li>
+              <li>Pain au Chocolat - <span class="price">€2.50</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Custom Cakes</h3>
+            <img
+              class="product-photo"
+              src="images\cakes.webp"
+              alt="custom cakes"
+            />
+
+            <ul>
+              <li>Chocolate Cake - <span class="price">€8.00</span></li>
+              <li>Carrot Cake - <span class="price">€9.00</span></li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
     <footer>Copyright 2026 Maison Sarah. All rights reserved.</footer>
   </body>
 </html>
