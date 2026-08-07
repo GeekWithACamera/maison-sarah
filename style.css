@@ -1,12 +1,23 @@
+html {
+  font-size: 62.5%;
+}
 body {
+  font-family: "Lato", sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.6;
   background-color: #faf5ee;
   color: #2f2a25;
 }
-/* a dark scheme for header and footer (grouped selector) with readable text, with a contrast ratio of at least 4.5:1 */
-header,
-footer {
-  background-color: #2f2a25;
-  color: #faf5ee;
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3.6rem;
+  letter-spacing: 0.05rem;
+}
+
+h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.4rem;
 }
 
 /* a grouped color for h1 and h2 with a contrast ratio of at least 4.5:1 on a background color of #faf5ee */
@@ -15,6 +26,20 @@ h2 {
   color: #2f2a25;
 }
 
+h1,
+h2,
+.brand {
+  font-family: "Playfair Display", serif;
+}
+
+/* a dark scheme for header and footer (grouped selector) with readable text, with a contrast ratio of at least 4.5:1 */
+header,
+footer {
+  background-color: #2f2a25;
+  color: #faf5ee;
+  text-align: center;
+  font-size: 1.4rem;
+}
 /* nav links styled through the descendant selector nav a with text-decoration: none and contrast ratio of at least 4.5:1 */
 nav a {
   text-decoration: none;
@@ -34,4 +59,5 @@ nav a {
 .tagline {
   font-size: 1.5em;
   color: #2f2a25;
+  font-style: italic;
 }
