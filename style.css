@@ -1,7 +1,6 @@
 html {
   font-size: 62.5%;
 }
-
 body {
   font-family: "Lato", sans-serif;
   font-size: 1.6rem;
@@ -41,7 +40,6 @@ footer {
   text-align: center;
   font-size: 1.4rem;
 }
-
 /* nav links styled through the descendant selector nav a with text-decoration: none and contrast ratio of at least 4.5:1 */
 nav a {
   text-decoration: none;
